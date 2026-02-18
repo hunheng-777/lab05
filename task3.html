@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+         body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-container {
+            background: rgba(182, 226, 238, 0.796);
+            backdrop-filter: blur(10px);
+            padding: 50px 75px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 320px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+          h1 {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+         .input-group {
+            margin-bottom: 18px;
+            position: relative;
+        }
+         label {
+            color: white;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            border-radius: 20px;
+        }
+         .input-wrapper {
+             border-radius: 20px;
+            position: relative;
+        }
+        input, select {
+         width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 12px;  
+        font-size: 14px;
+         background: rgba(255, 255, 255, 0.8);
+}
+
+        
+     </style>
+</head>
+<div class="login-container">
+    <h1>regester </h1>
+    <div class="input-group">
+   <label for="fullname"> fullname</label>
+    <div class="input-wrapper">
+        <input type="text" id="fullname"> 
+        <span class="icon"></span>
+    </div>
+    </div>
+    <div class="input-group">
+        <label for="age">Age</label>
+        <div>
+           <div class="input-wrapper">
+            <input type="number" id="age">
+            <span class="icon"></span>
+           </div> 
+        </div>
+        </div>
+        <div class="input-group">
+        <label for="phone-number"> Phone-number</label>
+        <div class="input-wrapper">
+            <input type="text" id="phone-number">
+            <span class="icon"></span>
+          </div>  
+        </div>
+        
+        <div class="input-group">
+       <label for="gender">Gender</label>
+       <select name="gender" id="gender">
+       <option value="female">female</option>
+       <option value="male">male</option>
+        <option value="other">other</option>
+       </select>
+    </div>
+    <label for="province">Province</label>
+<select id="province"></select>
+
+<label for="district">District</label>
+<select id="district"></select>
+
+<label for="commune">Commune</label>
+<select id="commune"></select>
+
+<label for="village">Village</label>
+<select id="village"></select>
+
+    </div>
+
+
+</div>
+<body>
+    <script>
+        
+    </script>
+</body>
+</html>
